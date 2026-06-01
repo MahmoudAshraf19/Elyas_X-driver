@@ -1,0 +1,182 @@
+{
+  "project_info": {
+    "project_number": "277476915365",
+    "project_id": "eliyasx",
+    "storage_bucket": "eliyasx.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:277476915365:android:b89d4030ca170ce389754c",
+        "android_client_info": {
+          "package_name": "com.elyas.customer"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "277476915365-6o8jok1hkf4kjvuhuhtp4s8rtqfvmsoa.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.elyas.customer",
+            "certificate_hash": "56f883c11ebe7d49f42a29a7eb343a8aa74ee83e"
+          }
+        },
+        {
+          "client_id": "277476915365-mdc633bqr04vqecndcbaicpun7pa0s21.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.elyas.customer",
+            "certificate_hash": "da16dddae84de948149f2c081b7adfa992dcdb46"
+          }
+        },
+        {
+          "client_id": "277476915365-nrqjiv2f3m83aj21ofv0aq7havf7qgao.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.elyas.customer",
+            "certificate_hash": "bc273bf3341a5480017f4c51cac9468adeea4394"
+          }
+        },
+        {
+          "client_id": "277476915365-sebbp08oejbi51o16nu0l28n8bjbnk59.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.elyas.customer",
+            "certificate_hash": "9c4e56327459b16551c8a4b13132abdfc05d6849"
+          }
+        },
+        {
+          "client_id": "277476915365-525ckufni2n0ktj5kecnljk867c5ju9i.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA06JTPmY_zRfyM8RVdWvL2Aj-TBnw0AYk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "277476915365-525ckufni2n0ktj5kecnljk867c5ju9i.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "277476915365-49sguseuevl9r93u7pn73d58obq1ttgi.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.elyas.customer"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:277476915365:android:6a4d6c3ba63d7ad589754c",
+        "android_client_info": {
+          "package_name": "com.elyas.driver"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "277476915365-aqbvv46ci4hbr206mnharqbmh8b67a4v.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.elyas.driver",
+            "certificate_hash": "0da956d0983bddd248c595b1d965ac749249323c"
+          }
+        },
+        {
+          "client_id": "277476915365-ri7ssaels1vlf41m7r4f9t7jdjv2t7vt.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.elyas.driver",
+            "certificate_hash": "649e36f53089d57d68a5df41f056e2d221502664"
+          }
+        },
+        {
+          "client_id": "277476915365-525ckufni2n0ktj5kecnljk867c5ju9i.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA06JTPmY_zRfyM8RVdWvL2Aj-TBnw0AYk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "277476915365-525ckufni2n0ktj5kecnljk867c5ju9i.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "277476915365-49sguseuevl9r93u7pn73d58obq1ttgi.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.elyas.customer"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:277476915365:android:7aef4eb52f71ee7889754c",
+        "android_client_info": {
+          "package_name": "com.elyas.restaurant"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "277476915365-29j22fm6nqcpl6idu2sf5t4j1ptog8qt.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.elyas.restaurant",
+            "certificate_hash": "7d0a35149c357332387d44d00a48ff6071466a98"
+          }
+        },
+        {
+          "client_id": "277476915365-q7e2tp67ogqtaaknfsjh8n6nn5rj86m1.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.elyas.restaurant",
+            "certificate_hash": "58eb75302a6fbb9da5ddacc190cb1ce22a436242"
+          }
+        },
+        {
+          "client_id": "277476915365-525ckufni2n0ktj5kecnljk867c5ju9i.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA06JTPmY_zRfyM8RVdWvL2Aj-TBnw0AYk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "277476915365-525ckufni2n0ktj5kecnljk867c5ju9i.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "277476915365-49sguseuevl9r93u7pn73d58obq1ttgi.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.elyas.customer"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

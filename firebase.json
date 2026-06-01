@@ -1,0 +1,40 @@
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "star-life-a766f",
+          "appId": "1:382273146870:android:a088962f68847eb81841d7",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "ios": {
+        "default": {
+          "projectId": "flexwebs-3c1d9",
+          "appId": "1:275231286183:ios:41db834ad07367999d0c82",
+          "uploadDebugSymbols": false,
+          "fileOutput": "ios/Runner/GoogleService-Info.plist"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "star-life-a766f",
+          "configurations": {
+            "android": "1:382273146870:android:a088962f68847eb81841d7",
+            "ios": "1:382273146870:ios:456db952e3965ebd1841d7",
+            "web": "1:382273146870:web:137216ac1a8d2d2b1841d7"
+          }
+        }
+      }
+    }
+  },
+  "firestore": {
+    "database": "(default)",
+    "location": "nam5",
+    "rules": "firestore.rules",
+    "indexes": "firestore.indexes.json"
+  },
+  "storage": {
+    "rules": "storage.rules"
+  }
+}
